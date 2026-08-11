@@ -20,3 +20,6 @@ for i in range(2,number):
 else:
 
     print("Prime")
+
+# armstrong or not
+
