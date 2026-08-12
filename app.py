@@ -35,4 +35,8 @@ git add.app.py >> add only the app.py into the staging area
 git commit -m "message" >> commit the current change (version) into the git reprosity
 commit >> a snapshot of your project at a particular point
 git log >> the entire history and list of all commits from the directory
+git branch >> list all the branches from the list
+git branch development >> create new branch named development
+
+
 '''
