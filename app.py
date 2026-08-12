@@ -36,4 +36,3 @@ git commit -m "message" >> commit the current change (version) into the git repr
 commit >> a snapshot of your project at a particular point
 git log >> the entire history and list of all commits from the directory
 '''
-
